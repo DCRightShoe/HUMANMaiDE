@@ -1,0 +1,363 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 15px;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #222222;
+}
+
+nav {
+    width: 100%;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 30px;
+    flex-direction: row;
+    background-color: #cdeef3;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+}
+
+.logo-img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: black;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1400px;
+    margin: 15px auto;
+}
+
+.forum {
+    background-color: #cdeef3;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.forum h1 {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.threads {
+    background-color: #b6edbd;
+    border: 1px solid #69a875;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.new-post {
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.new-post summary {
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.new-post summary:hover {
+    background-color: #a4dfab;
+    border-radius: 10px;
+}
+
+.post-form {
+    padding: 20px;
+}
+
+.post-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.post-form input,
+.post-form select,
+.post-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.post-form button {
+    background-color: #cdeef3;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.thread {
+    border-bottom: 1px solid #83bd8b;
+}
+
+.thread:last-child {
+    border-bottom: none;
+}
+
+.thread summary {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 5px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.thread summary:hover {
+    background-color: #a4dfab;
+    border-radius: 5px;
+}
+
+.profile-icon {
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.business {
+    background-color: #cdeef3;
+}
+
+.nonprofit {
+    background-color: #fff1bc;
+}
+
+.artist {
+    background-color: #dfd1ef;
+}
+
+.thread-info {
+    flex: 1;
+}
+
+.thread-info h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.thread-info p {
+    margin-top: 5px;
+    margin-bottom: 0;
+    font-size: 13px;
+    color: #444444;
+}
+
+.paid {
+    color: darkgreen;
+    font-weight: bold;
+}
+
+.volunteer {
+    color: #805500;
+    font-size: 14px;
+}
+
+.available {
+    color: #63418a;
+    font-size: 14px;
+}
+
+.thread-content {
+    background-color: #e8f8e9;
+    border: 1px solid #83bd8b;
+    border-radius: 8px;
+    margin: 5px 0 15px 65px;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+.reply {
+    background-color: white;
+    border-left: 3px solid #69a875;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.reply p {
+    margin-bottom: 0;
+}
+
+.notice {
+    color: #555555;
+    font-size: 13px;
+}
+
+.university-section {
+    background-color: #cdeef3;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.university-section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 5px;
+}
+
+.university-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.university {
+    background-color: #b6edbd;
+    border: 1px solid #69a875;
+    border-radius: 10px;
+    padding: 20px;
+    flex: 1 1 300px;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+.university h3 {
+    margin-top: 0;
+}
+
+.university p {
+    margin: 5px 0;
+}
+
+.university a {
+    display: inline-block;
+    background-color: #cdeef3;
+    color: black;
+    text-decoration: none;
+    border: 1px solid #69a875;
+    border-radius: 5px;
+    padding: 8px 12px;
+    margin-top: 10px;
+    margin-right: 5px;
+}
+
+.university a:hover {
+    background-color: white;
+}
+
+footer {
+    background-color: #cdeef3;
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 15px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+@media (max-width: 800px) {
+
+    nav {
+        flex-direction: column;
+        font-size: 22px;
+        min-height: auto;
+    }
+
+    .logo-img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .nav-links {
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .forum h1 {
+        font-size: 35px;
+    }
+
+    .forum {
+        padding: 10px;
+    }
+
+    .threads {
+        padding: 15px;
+    }
+
+    .thread summary {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .thread-info {
+        flex-basis: 60%;
+    }
+
+    .thread-info h3 {
+        font-size: 16px;
+    }
+
+    .profile-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .thread-content {
+        margin-left: 0;
+    }
+
+    .university-list {
+        flex-direction: column;
+    }
+
+    .university {
+        flex: auto;
+    }
+}
