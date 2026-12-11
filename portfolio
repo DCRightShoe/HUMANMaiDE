@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html>
+    <body>
+        <head>
+            <link rel="humanmaideportfoliostyle" href="hmaidestyle">
+            <title>HumanMaide</title>
+        </head>
+    </body>
+    <header class="navbar">
+        <div class="logo">Portfolio</div>
+        <input type="text" class="search-bar" placeholder="Search for a Designer!">
+    </header>
+
+    <div class="designs">
+      <img src="https://www.lisburnmuseum.com/wp-content/uploads/2025/07/liveaidrockposteravgust85-scaled.jpg" alt="Designers in New York (based on your location)">
+      <div class="overlay">
+        <button class="save-button">Save</button>
+    </div>
+
+    <div class="designs">
+      <img src="https://assetsio.gnwcdn.com/jet-set-radio-new-header.jpg?width=1600&height=900&fit=crop&quality=100&format=png&enable=upscale&auto=webp" alt="Designers based on your interests">
+      <div class="overlay">
+        <button class="save-button">Save</button>
+      </div>
+    </div>
+
+    <div class="designs">
+      <img src="https://kotaku.com/igdb/image/upload/t_original/sc11e8s.jpg" alt="Designers based on your services">
+      <div class="overlay">
+        <button class="save-button">Save</button>
+      </div>
+    </div>
+
+</html>
