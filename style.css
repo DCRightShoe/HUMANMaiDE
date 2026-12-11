@@ -1,5 +1,4 @@
 body {
-
   margin: 5px;
 }
 
@@ -17,25 +16,31 @@ nav {
   border-bottom: solid #86d3bf 3px;
 }
 
-/* fix the problem with the container overflowing from the page */
 #home-main {
-  width: auto;
-  padding: 10px;
-  margin: 200px 10px;
-  height: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 20px;
-  flex-direction: row;
   background-color: #cdeef3;
   border: solid #86d3bf 3px;
   border-radius: 10px;
+  /* width: auto;
+  height: auto; */
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 100px 0px;
+  padding: 10px;
 }
 
 #home-description {
-  width: auto;
+  display: flex;
+  width:100%;
   height: auto;
+  align-items: center;
+  inline-size: 100%;
+  max-inline-size: 1100px;
+  justify-content: stretch;
+  justify-content: space-between;
+  font-size: 20px;
+  gap: 24px;
+  flex-direction: row;
 }
 
 #home-bottom {
