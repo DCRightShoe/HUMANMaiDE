@@ -4,7 +4,6 @@ body {
 
 nav {
   width: auto;
-  padding: 10px;
   height: auto;
   display: flex;
   align-items: center;
@@ -12,40 +11,37 @@ nav {
   font-size: 20px;
   flex-direction: row;
   background-color: #cdeef3;
-  /* border-top: solid #86d3bf 6px; */
-  border-bottom: solid #86d3bf 3px;
+  border: 2px solid #86d3bf;
+  border-radius: 20px;
+  padding: 20px;
 }
 
 #home-main {
   background-color: #cdeef3;
-  border: solid #86d3bf 3px;
-  border-radius: 10px;
-  /* width: auto;
-  height: auto; */
+  border: 2px solid #86d3bf;
+  border-radius: 20px;
+  padding: 20px;
   display: flex;
   align-items: center;
   flex-direction: column;
   margin: 100px 0px;
-  padding: 10px;
 }
 
 #home-description {
   display: flex;
-  width:100%;
+  width: 100%;
   height: auto;
   align-items: center;
   inline-size: 100%;
   max-inline-size: 1100px;
-  justify-content: stretch;
   justify-content: space-between;
   font-size: 20px;
-  gap: 24px;
+  gap: 200px;
   flex-direction: row;
 }
 
 #home-bottom {
   width: auto;
-  padding: 20px;
   word-wrap: normal;
   height: auto;
   display: flex;
@@ -54,9 +50,9 @@ nav {
   font-size: 20px;
   flex-direction: row;
   background-color: #cdeef3;
-  border: solid #86d3bf 3px;
-  border-radius: 10px;
-  /* align-self: flex-end; */
+  border: 2px solid #86d3bf;
+  border-radius: 20px;
+  padding: 20px;
 }
 
 .nav-links > a {
@@ -64,7 +60,6 @@ nav {
 }
 
 .nav-links {
-  /* margin: 0 10px; */
   padding-bottom: 0;
   justify-items: space-around;
 }
@@ -72,4 +67,9 @@ nav {
 .logo-img {
   width: 100px;
   height: 100px;
+}
+
+#home-description h1,
+#home-description p {
+  margin: 0;
 }
