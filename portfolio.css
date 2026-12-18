@@ -1,12 +1,14 @@
-.body {
+body {
   background-color: papayawhip;
   color: #2b2b2b;
+  margin: 5px;
+  font-family: Arial, sans-serif;
 }
 
 /* Top Navbar */
 nav {
   width: auto;
-  height: auto;
+  min-height: 100px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -15,13 +17,8 @@ nav {
   background-color: #cdeef3;
   border: 2px solid #86d3bf;
   border-radius: 20px;
-  padding: 20px;
-  margin-bottom: 80px;
-}
-
-nav a {
-  border: 1px solid #69a875;
-  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 50px;
 }
 
 nav a:hover {
@@ -32,7 +29,6 @@ nav a:hover {
 a {
   color: black;
   text-decoration: none;
-  padding: 10px;
 }
 
 a:hover {
@@ -43,13 +39,31 @@ a:focus {
   color: black;
 }
 
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: bold;
+}
+
+.nav-links > a {
+  padding: 10px;
+  border: 1px solid #69a875;
+  border-radius: 5px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 0;
+}
+
 .logo-img {
   width: 100px;
   height: 100px;
-}
-
-.logo {
-  /* color: ; */
 }
 
 .search-bar {

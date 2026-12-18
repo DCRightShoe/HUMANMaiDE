@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="forum.css" />
+    <title>HUMANMa&#824;i&#824;DE - Forum</title>
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">
+        <a href="index.html">
+          <img
+            class="logo-img"
+            src="https://ih1.redbubble.net/image.24205593.9197/raf,360x360,075,t,fafafa:ca443f4786.u1.webp"
+            alt="HUMANMaiDE"
+          />
+        </a>
+
+        <span>HUMANMaiDE</span>
+      </div>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="forum">
+        <h1>Forum</h1>
+
+        <p class="intro">
+          Connecting businesses with artists and graphic designers.
+        </p>
+
+        <div class="threads">
+          <details class="new-post">
+            <summary>+ Create a new post</summary>
+
+            <div class="post-form">
+              <label for="username">Name or Business Name</label>
+              <input type="text" id="username" />
+
+              <label for="title">Title</label>
+              <input type="text" id="title" />
+
+              <label for="category">Category</label>
+
+              <select id="category">
+                <option>Paid Opportunity</option>
+                <option>Volunteer Opportunity</option>
+                <option>Available Artist</option>
+              </select>
+
+              <label for="budget">Budget (if applicable)</label>
+              <input type="text" id="budget" />
+
+              <label for="description">Description</label>
+              <textarea id="description" rows="5"></textarea>
+
+              <button type="button" disabled>Publish Post</button>
+
+              <p class="notice">
+                Posting functionality is not currently available.
+              </p>
+            </div>
+          </details>
+
+          <p class="notice">
+            The following posts are examples of potential opportunities.
+          </p>
+
+          <details class="thread">
+            <summary>
+              <div class="profile-icon business">MB</div>
+
+              <div class="thread-info">
+                <h3>Hiring a Graphic Designer for a Bakery Logo</h3>
+                <p>Maple Street Bakery | Business</p>
+              </div>
+
+              <span class="paid">$150</span>
+            </summary>
+
+            <div class="thread-content">
+              <p>
+                We are looking for a graphic designer who can create an original
+                logo for our family-owned bakery. We would prefer to work with
+                an artist rather than use AI to generate our logo.
+              </p>
+
+              <h4>Replies</h4>
+
+              <div class="reply">
+                <strong>Alex Designs</strong>
+                <p>
+                  Hi! I am a graphic design student and would be interested in
+                  working on this project.
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <details class="thread">
+            <summary>
+              <div class="profile-icon business">EB</div>
+
+              <div class="thread-info">
+                <h3>Looking for an Artist to Design a Logo</h3>
+                <p>Evergreen Books | Business</p>
+              </div>
+
+              <span class="paid">$250</span>
+            </summary>
+
+            <div class="thread-content">
+              <p>
+                Our independent bookstore is looking for an artist who can
+                create a logo inspired by literature and nature. Graphic design
+                students are welcome to participate.
+              </p>
+
+              <h4>Replies</h4>
+
+              <div class="reply">
+                <strong>Jordan Illustration</strong>
+                <p>
+                  I specialize in illustrations inspired by nature and would be
+                  interested in this opportunity.
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <details class="thread">
+            <summary>
+              <div class="profile-icon business">GR</div>
+
+              <div class="thread-info">
+                <h3>Logo Needed for a Gardening Business</h3>
+                <p>Green Roots Gardening | Business</p>
+              </div>
+
+              <span class="paid">$200</span>
+            </summary>
+
+            <div class="thread-content">
+              <p>
+                We are starting a gardening business and are looking for someone
+                who can create a logo incorporating plants and other elements of
+                nature.
+              </p>
+            </div>
+          </details>
+
+          <details class="thread">
+            <summary>
+              <div class="profile-icon nonprofit">NW</div>
+
+              <div class="thread-info">
+                <h3>Volunteer Artist Needed for Conservation Group</h3>
+                <p>Native Wildlife Initiative | Nonprofit</p>
+              </div>
+
+              <span class="volunteer">Volunteer</span>
+            </summary>
+
+            <div class="thread-content">
+              <p>
+                We are a small nonprofit organization working to protect native
+                wildlife. We are looking for an artist who would be interested
+                in voluntarily creating a logo for our organization.
+              </p>
+            </div>
+          </details>
+
+          <details class="thread">
+            <summary>
+              <div class="profile-icon nonprofit">CG</div>
+
+              <div class="thread-info">
+                <h3>Community Garden Logo</h3>
+                <p>Community Garden Project | Nonprofit</p>
+              </div>
+
+              <span class="volunteer">Volunteer</span>
+            </summary>
+
+            <div class="thread-content">
+              <p>
+                Our community garden is looking for an artist interested in
+                creating a logo that represents biodiversity, sustainability and
+                community involvement.
+              </p>
+            </div>
+          </details>
+
+          <details class="thread">
+            <summary>
+              <div class="profile-icon artist">AD</div>
+
+              <div class="thread-info">
+                <h3>Graphic Design Student Available for Work</h3>
+                <p>Alex Designs | Artist</p>
+              </div>
+
+              <span class="available">Available</span>
+            </summary>
+
+            <div class="thread-content">
+              <p>
+                I am a graphic design student interested in gaining professional
+                experience and expanding my portfolio by designing logos for
+                small businesses.
+              </p>
+            </div>
+          </details>
+
+          <details class="thread">
+            <summary>
+              <div class="profile-icon artist">JI</div>
+
+              <div class="thread-info">
+                <h3>Independent Illustrator Looking for Clients</h3>
+                <p>Jordan Illustration | Artist</p>
+              </div>
+
+              <span class="available">Available</span>
+            </summary>
+
+            <div class="thread-content">
+              <p>
+                I specialize in traditional illustration and digital graphic
+                design. I am interested in helping businesses develop original
+                logos without the use of generative AI.
+              </p>
+            </div>
+          </details>
+
+          <details class="thread">
+            <summary>
+              <div class="profile-icon artist">TA</div>
+
+              <div class="thread-info">
+                <h3>Artist Interested in Environmental Projects</h3>
+                <p>Taylor Art | Artist</p>
+              </div>
+
+              <span class="available">Available</span>
+            </summary>
+
+            <div class="thread-content">
+              <p>
+                I am interested in working with businesses and nonprofit
+                organizations that focus on environmental conservation and
+                sustainability.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>HUMANMaiDE | 2026</p>
+      <p>
+        Supporting human artists and graphic designers. |
+        <a href="about.html">Contact</a>
+      </p>
+    </footer>
+  </body>
+</html>
