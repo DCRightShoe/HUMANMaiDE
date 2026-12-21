@@ -1,0 +1,40 @@
+body { 
+  background-color: #cdeef3;
+  color: #2b2b2b;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  background-color: #86d3bf;
+}
+
+.logo {
+  color: #2b2b2b;
+  font-weight: bold;
+}
+
+.search-bar {
+  padding: 12px 20px;
+  border: #86d3bf;
+  border-radius: 24px;
+  background-color: #cdeef3;
+  color: #2b2b2b;
+}
+
+.gallery {
+  display: grid;
+  gap: 20px;
+  padding: 16px 24px;
+}
+
+.designs {
+  position: flex;
+  background-color: #86d3bf;
+}
+
+.designs img {
+  width: 300px;
+}
