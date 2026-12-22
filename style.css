@@ -88,11 +88,11 @@ a:focus {
 }
 
 .home-gif {
-  width: 400px;
+  width: 200px;
   max-width: 100%;
   height: auto;
   display: block;
-  margin: 15px auto;
+  margin: 10px auto;
 }
 
 .page-gif {
