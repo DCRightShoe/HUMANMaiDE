@@ -91,6 +91,10 @@ main {
   margin-bottom: 10px;
 }
 
+.page-gif {
+  width: 150px;
+  height: 150px;
+}
 .intro {
   text-align: center;
   margin-bottom: 25px;
