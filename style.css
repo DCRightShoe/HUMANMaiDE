@@ -133,8 +133,6 @@ a:focus {
   width: 250px;
   max-width: 100%;
   height: auto;
-  border: 2px solid gray;
-  border-radius: 20px;
 }
 
 .home-sub1,
@@ -228,7 +226,14 @@ footer,
 @media (prefers-reduced-motion: reduce) {
 
   .home-gif,
-  .page-gif {
+  .page-gif,
+  .home-sub1 > a,
+  .home-sub2 > a {
     display: none;
+  }
+
+  .home-sub1,
+  .home-sub2 {
+    justify-content: center;
   }
 }
