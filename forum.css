@@ -71,11 +71,13 @@ a:focus {
 
 
 main {
+  width: 95%;
   max-width: 1400px;
   margin: 15px auto;
 }
 
-.forum {
+.forum,
+.topic {
   background-color: #cdeef3;
   border: 1px solid black;
   border-radius: 20px;
@@ -150,25 +152,26 @@ main {
 }
 
 .thread {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 5px;
   border-bottom: 1px solid #83bd8b;
+  text-decoration: none;
 }
 
 .thread:last-child {
   border-bottom: none;
 }
 
-.thread summary {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  padding: 15px 5px;
-  cursor: pointer;
-  list-style: none;
-}
-
-.thread summary:hover {
+.thread:hover {
   background-color: #a4dfab;
   border-radius: 5px;
+  text-decoration: none;
+}
+
+.thread:hover h3 {
+  text-decoration: underline;
 }
 
 .profile-icon {
@@ -197,6 +200,7 @@ main {
 
 .thread-info {
   flex: 1;
+  min-width: 0;
 }
 
 .thread-info h3 {
@@ -220,134 +224,93 @@ main {
 .volunteer {
   color: #805500;
   font-size: 14px;
+  font-weight: bold;
 }
 
 .available {
   color: #63418a;
   font-size: 14px;
+  font-weight: bold;
 }
 
-.thread-content {
-  background-color: #e8f8e9;
-  border: 1px solid #83bd8b;
-  border-radius: 8px;
-  margin: 5px 0 15px 65px;
-  padding: 15px;
+.topic {
+  display: none;
+}
+
+.topic:target {
+  display: block;
+}
+
+.topic:target ~ .forum-list {
+  display: none;
+}
+
+.topic h1 {
+  font-size: 30px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.discussion {
+  background-color: #b6edbd;
+  border: 1px solid #69a875;
+  border-radius: 15px;
+  padding: 25px;
   line-height: 1.6;
 }
 
+.discussion h3 {
+  margin-top: 0;
+}
+
+.discussion h2 {
+  border-top: 1px solid #69a875;
+  padding-top: 20px;
+  margin-top: 25px;
+}
+
 .reply {
-  background-color: white;
-  border-left: 3px solid #69a875;
-  padding: 10px;
-  margin-top: 10px;
+  background-color: #e8f8e9;
+  border: 1px solid #83bd8b;
+  border-left: 4px solid #69a875;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 15px 0;
 }
 
 .reply p {
   margin-bottom: 0;
 }
 
-.notice {
-  color: #555555;
-  font-size: 13px;
-}
-
-.university-section {
-  background-color: #cdeef3;
-  border: 1px solid black;
-  border-radius: 20px;
-  padding: 25px;
-  margin-top: 15px;
-  line-height: 1.5;
-}
-
-.university-section h2 {
-  text-align: center;
-  font-size: 30px;
-  margin-top: 5px;
-}
-
-.university-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-  margin-top: 20px;
-}
-
-.university {
+.back-button {
+  display: inline-block;
   background-color: #b6edbd;
   border: 1px solid #69a875;
-  border-radius: 10px;
-  padding: 20px;
-  flex: 1 1 300px;
-  min-width: 0;
-  overflow-wrap: break-word;
-}
-
-.university h3 {
-  margin-top: 0;
-}
-
-.university p {
-  margin: 5px 0;
-}
-
-.university a {
-  display: inline-block;
-  background-color: #cdeef3;
-  color: black;
-  text-decoration: none;
-  border: 1px solid #69a875;
   border-radius: 5px;
-  padding: 8px 12px;
-  margin-top: 10px;
-  margin-right: 5px;
+  padding: 10px 15px;
 }
 
-.university a:hover {
-  background-color: white;
-}
-
-footer {
-  width: auto;
-  background-color: #cdeef3;
-  border: 1px solid black;
-  border-radius: 15px;
-  padding: 15px;
-  margin-top: 15px;
-  text-align: center;
+.back-button:hover {
+  background-color: #a4dfab;
 }
 
 @media (max-width: 800px) {
-  nav {
-    flex-direction: column;
-    font-size: 22px;
-    min-height: auto;
-  }
-
-  .logo-img {
-    width: 100px;
-    height: 100px;
-  }
-
-  .nav-links {
-    gap: 20px;
-    padding: 10px;
-  }
 
   .forum h1 {
     font-size: 35px;
   }
 
-  .forum {
+  .forum,
+  .topic {
     padding: 10px;
   }
 
-  .threads {
+  .threads,
+  .discussion {
     padding: 15px;
   }
 
-  .thread summary {
+  .thread {
     flex-wrap: wrap;
     gap: 10px;
   }
@@ -365,15 +328,11 @@ footer {
     height: 40px;
   }
 
-  .thread-content {
-    margin-left: 0;
+  .topic h1 {
+    font-size: 24px;
   }
 
-  .university-list {
-    flex-direction: column;
-  }
-
-  .university {
-    flex: auto;
+  .post-form {
+    padding: 10px;
   }
 }
